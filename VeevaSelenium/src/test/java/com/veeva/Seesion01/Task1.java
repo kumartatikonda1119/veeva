@@ -19,7 +19,6 @@ public class Task1 {
         driver.findElement(By.xpath("//input[@type='email']")).sendKeys("kumartatikonda1119@gmail.com");
         driver.findElement(By.xpath("//input[@type='password']")).sendKeys("kumar");
         driver.findElement(By.xpath("//button[@type='submit']")).click();
-
 //        Thread.sleep(5000);
         Thread.sleep(5000);
         driver.quit();
