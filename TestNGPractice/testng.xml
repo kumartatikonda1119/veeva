@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+    <test thread-count="5" name="BrowserExample">
+        <classes>
+            <class name="newone.New">
+                <methods>
+                    <include name="mani"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test thread-count="5" name="SoftAssertions">
+        <classes>
+            <class name="newone.SoftAssertions"/>
+        </classes>
+    </test>
+    <test thread-count="5" name="LifecycleHooks">
+        <classes>
+            <class name="newone.BeforeAndAfter"/>
+        </classes>
+    </test>
+    <test thread-count="5" name="ParameterizedExample">
+        <parameter name="username" value="sample-user"/>
+        <parameter name="password" value="sample-password"/>
+        <classes>
+            <class name="newone.ParametersPractice"/>
+        </classes>
+    </test>
+</suite>
+

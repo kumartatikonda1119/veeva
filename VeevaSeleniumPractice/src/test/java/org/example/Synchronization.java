@@ -8,7 +8,7 @@ public class Synchronization {
     public static void main(String[] args) throws InterruptedException {
         WebDriver driver = new ChromeDriver();
         driver.get("https://github.com/kumartatikonda1119");
-        driver.findElement(By.linkText("Repositories")).click();
+        driver.findElement(By.xpath("(//*[@class='UnderlineNav-item js-responsive-underlinenav-item js-selected-navigation-item'])[1]")).click();
         Thread.sleep(2000);
         driver.quit();
     }
