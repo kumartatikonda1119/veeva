@@ -23,13 +23,17 @@ class Locators{
 //
 //        By.name("email") — Good for form inputs.
 //
+//        By.className("btn") - directly we can use class
+
+//        By.tagName("input") — Often match multiple elements.
+
+//        By.linkText("Login") / By.partialLinkText("Log") — Only for <a> tags.
+
 //        By.cssSelector(...) — Fast, clean, native to browsers.
 //
 //        By.xpath(...) — Powerful (can traverse up the DOM), slightly slower.
 //
-//        By.linkText("Login") / By.partialLinkText("Log") — Only for <a> tags.
 //
-//        By.className("btn") / By.tagName("input") — Often match multiple elements.
 
 //        List<WebElement> products = driver.findElements(By.tagName("div"));
 //
@@ -38,8 +42,14 @@ class Locators{
 //        for (WebElement product : products) {
 //            System.out.println(product.getText());
 //        }
-        driver.findElement(By.linkText("Xpath and Css")).click();
-
+        driver.findElement(By.id(""));
+        driver.findElement(By.name(""));
+        driver.findElement(By.className(""));
+        driver.findElement(By.tagName(""));
+        driver.findElement(By.linkText(""));
+        driver.findElement(By.partialLinkText("Xpath and Css")).click();
+        driver.findElement(By.cssSelector(""));
+        driver.findElement(By.xpath(""));
         driver.quit();
 
     }
