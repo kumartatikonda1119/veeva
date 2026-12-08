@@ -1,17 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name = "Suite">
+<suite name="Suite">
+    <groups>
+        <run>
+            <include name="sanity"/>
+        </run>
+    </groups>
     <test>
-        <groups>
-            <run>
-                <include name = "sanity"/>
-
-       <classes>
-           <class name = "newone.ParametersPractice">
-
-           </class>
-       </classes>
-
-            </run>
-        </groups>
+        <classes>
+            <class name="newone.ParametersPractice">
+            </class>
+        </classes>
     </test>
 </suite>
