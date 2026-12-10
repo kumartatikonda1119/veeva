@@ -1,45 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<suite name="Suite">
-
-    <test thread-count="5" name="BrowserExample">
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/veeva/TestNGPractice/src/test/java/MyPractice">
         <classes>
-            <class name="newone.New">
+            <class name="MyPractice.Annotations">
                 <methods>
-                    <include name="mani"/>
+                    <include name="openapp"/>
+                    <include name="login"/>
+                    <include name="logout"/>
                 </methods>
             </class>
-        </classes>
-    </test>
-
-    <test thread-count="5" name="SoftAssertions">
-        <classes>
-            <class name="newone.SoftAssertions"/>
-        </classes>
-    </test>
-
-    <test thread-count="5" name="LifecycleHooks">
-        <classes>
-            <class name="newone.BeforeAndAfter"/>
-        </classes>
-    </test>
-
-    <test thread-count="5" name="ParameterizedExample">
-        <parameter name="username" value="sample-user"/>
-        <parameter name="password" value="sample-password"/>
-        <classes>
-            <class name="newone.ParametersPractice"/>
-        </classes>
-    </test>
-    <test>
-        <classes>
-            <class name="newone.TestPriority">
+            <class name="MyPractice.BeforeAndAfter">
                 <methods>
-                    <include>
-
-                    </include>
+                    <include name="search"/>
+                    <include name="advSearch"/>
                 </methods>
             </class>
         </classes>
     </test>
 </suite>
-
