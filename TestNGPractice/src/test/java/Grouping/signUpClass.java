@@ -8,7 +8,7 @@ public class signUpClass {
         System.out.println("paid in rupees functional testing");
     }
 
-    @Test(groups = {"sanity", "regression"})
+     @Test(groups = {"sanity", "regression"})
     void payinDollars() {
         System.out.println("paid in dollars functional testing");
     }
