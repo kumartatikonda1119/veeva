@@ -9,7 +9,7 @@ public class Logger {
           
     }
       
-    List<String> logs = new ArrayList<>();
+    static List<String> logs = new ArrayList<>();
     void log(String message) {
           logs.add(message);
     }
@@ -27,23 +27,35 @@ public class Logger {
         return instance;
     }
 }
-class Main{
-    static void main() {
-//        Logger logger = Logger.getInstance();
-//        Logger logger1 = Logger.getInstance();
-//        logger.log("hello i am a log");
-//        for(String i: logger.logs) {
-//            System.out.println(i);
-//        }
-//        System.out.println(logger1.getLogCount());
+class Main {
+    public static void main(String[] args) throws InterruptedException {
         int n = 5;
-        Logger[] loggers = new Logger[5];
-        for(int i = 0; i < n; i++) {
-            loggers[i] = () -> {
+        Thread[] threads = new Thread[n];
+        Logger[] instances = new Logger[n];
 
+        for (int i = 0; i < n; i++) {
+            final int ind = i;
+            threads[i] = new Thread(() -> {
+                Logger logger = Logger.getInstance();
+                instances[ind] = logger;
+                logger.log("Message from Thread " + (ind + 1));
+            });
+            threads[i].start();
+        }
+        for (Thread thread : threads) {
+            thread.join();
+        }
+
+        boolean allSameInstance = true;
+        for (int i = 1; i < n; i++) {
+            if (instances[i] != instances[0]) {
+                allSameInstance = false;
+                break;
             }
         }
 
-
+        System.out.println(" same instance: " + allSameInstance);
+        System.out.println("log count: " + Logger.getInstance().getLogCount() + Logger.logs);
     }
 }
+

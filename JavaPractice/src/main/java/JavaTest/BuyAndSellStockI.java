@@ -13,7 +13,7 @@ public class BuyAndSellStockI {
                 mini = nums[i];
                 maxi = nums[i];
             }
-            ans = Math.abs(maxi - mini);
+            ans = Math.max(maxi - mini, ans);
         }
         return ans;
     }
