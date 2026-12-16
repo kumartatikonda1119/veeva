@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="C:/veeva/ProjectStructure/src/test/java/tests/HomeTest.java">
+        <classes>
+            <class name="tests.HomeTest">
+                <methods>
+                    <include name="verifyNavbarNavigation"></include>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
