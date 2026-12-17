@@ -8,7 +8,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import utilities.WaitUtils;
 
 public class BasePage {
-    WebDriver driver;
+    protected WebDriver driver;
     protected WaitUtils waitUtils;
     public BasePage(WebDriver driver) {
         this.driver = driver;
@@ -17,7 +17,7 @@ public class BasePage {
     protected void click(By locator) {
         waitUtils.waitForClickable(locator).click();
     }
-    void type(By locator, String data) {
+    protected void type(By locator, String data) {
         WebElement element = driver.findElement(locator);
         element.clear();
         element.sendKeys(data);
@@ -32,4 +32,5 @@ public class BasePage {
             return false;
         }
     }
+
 }

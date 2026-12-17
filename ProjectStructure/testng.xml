@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="All Test Suite">
-    <test name="C:/veeva/ProjectStructure/src/test/java/tests/HomeTest.java">
+<suite name="Chitram Automation Suite">
+    <test name="MyTests">
         <classes>
-            <class name="tests.HomeTest">
-                <methods>
-                    <include name="verifyNavbarNavigation"></include>
-                </methods>
+<!--            <class name="tests.HomeTest">-->
+<!--            </class>-->
+            <class name="tests.LoginTest">
             </class>
         </classes>
     </test>

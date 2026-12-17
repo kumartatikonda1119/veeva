@@ -24,5 +24,8 @@ public class WaitUtils {
     public boolean waitForUrlContains(String url) {
         return wait.until(ExpectedConditions.urlContains(url));
     }
+    public boolean waitForUrlNotContains(String urlFraction) {
+        return wait.until(ExpectedConditions.not(ExpectedConditions.urlContains(urlFraction)));
+    }
 
 }
