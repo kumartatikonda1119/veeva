@@ -6,7 +6,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 class Locators{
     public static void main(String[] args) throws InterruptedException {
         WebDriver driver = new ChromeDriver();
-        driver.get("https://practice.expandtesting.com/#tools");
+        driver.get("https://chitram.dev");
         driver.manage().window().maximize();
 //        1.ID
 //        2.Name
@@ -42,15 +42,17 @@ class Locators{
 //        for (WebElement product : products) {
 //            System.out.println(product.getText());
 //        }
-        driver.findElement(By.id(""));
-        driver.findElement(By.name(""));
-        driver.findElement(By.className(""));
-        driver.findElement(By.tagName(""));
-        driver.findElement(By.linkText(""));
-        driver.findElement(By.partialLinkText("Xpath and Css")).click();
-        driver.findElement(By.cssSelector(""));
-        driver.findElement(By.xpath(""));
+//        driver.findElement(By.id(""));
+//        driver.findElement(By.name(""));
+//        driver.findElement(By.className(""));
+//        driver.findElement(By.tagName(""));
+//        driver.findElement(By.linkText(""));
+//        driver.findElement(By.partialLinkText("Xpath and Css")).click();
+//        driver.findElement(By.cssSelector(""));
+        driver.findElement(By.xpath("//a[normalize-space()='Sign In']")).click();
+        Thread.sleep(3000);
         driver.quit();
+
 
     }
 }
