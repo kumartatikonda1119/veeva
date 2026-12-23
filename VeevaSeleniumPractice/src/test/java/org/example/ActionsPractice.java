@@ -15,7 +15,7 @@ public class ActionsPractice
         WebElement img = driver.findElement(By.cssSelector("img[alt='User Avatar'][data-testid='img-user-1']"));
         action.moveToElement(img).perform();
 //        action.contextClick(img).perform();
-        Thread.sleep(2000);
+//        Thread.sleep(2000);
 
         action.keyDown(Keys.CONTROL).sendKeys("a").keyUp(Keys.CONTROL).perform();
         Thread.sleep(2000);
