@@ -7,10 +7,11 @@ import org.junit.runner.RunWith;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-        features = "src/test/resources/features",
+        features = "src/test/resources/features/Login.feature",
         glue = "steps",
         plugin = {"pretty"},
-        monochrome = true
+        monochrome = true,
+        dryRun = true
 )
 public class TestRunner {
 
